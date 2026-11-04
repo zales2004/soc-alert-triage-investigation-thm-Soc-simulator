@@ -58,6 +58,24 @@ The complete investigation and analysis are documented in:
 
 [**TryHackMe Phishing Unfolding — SOC Investigation Report**](TryHackMe_Phishing_Unfolding_SOC_Report.pdf)
 
+## Additional SOC Simulator Exercise — November 2026
+
+A further email-security and firewall investigation exercise was documented on 4 November 2026. It covers inbound phishing analysis, URL reputation checks, firewall-blocked outbound activity, and cross-alert correlation.
+
+**Detailed report:** [TryHackMe SOC Simulator — Email Phishing & Firewall Investigation](TryHackMe_SOC_Simulator_Email_Phishing_Firewall_Investigation_Nov_2026.md)
+
+The supplied dashboard screenshot for this exercise reported:
+
+| Metric | Result |
+|---|---:|
+| Closed alerts | 5 |
+| True-positive identification rate | 100% |
+| False-positive identification rate | 100% |
+| Mean time to resolve | 3 minutes |
+| Mean dwell time | 8 minutes |
+
+Four alert/event records are described in the detailed report; the fifth closed alert was not included in the supplied case details. These dashboard metrics are simulator-reported and are specific to this exercise.
+
 ## Skills Demonstrated
 
 - SOC Alert Triage
